@@ -1,0 +1,137 @@
+{
+  "data_label": "SYNTHETIC DEMONSTRATION DATA",
+  "summary": {
+    "language_cohort": {
+      "missing_pct": 0.0,
+      "counts": {
+        "English": 184,
+        "Bilingual": 168,
+        "Hindi": 148
+      }
+    },
+    "password_manager": {
+      "missing_pct": 0.0,
+      "counts": {
+        "yes": 253,
+        "no": 247
+      }
+    },
+    "passphrase_preference": {
+      "missing_pct": 0.0,
+      "counts": {
+        "no": 178,
+        "yes": 172,
+        "unsure": 150
+      }
+    },
+    "reuse_frequency": {
+      "missing_pct": 0.0,
+      "counts": {
+        "never": 178,
+        "sometimes": 164,
+        "often": 158
+      }
+    },
+    "creation_method": {
+      "missing_pct": 0.0,
+      "counts": {
+        "mixed": 176,
+        "manager_generated": 163,
+        "self_made": 161
+      }
+    },
+    "memory_strategy": {
+      "missing_pct": 0.0,
+      "counts": {
+        "memorise": 170,
+        "manager": 168,
+        "written": 162
+      }
+    }
+  },
+  "tests": [
+    {
+      "x": "reuse_frequency",
+      "y": "password_manager",
+      "given": "language_cohort",
+      "n": 500,
+      "mi_bits": 0.015097513958237534,
+      "p": 0.12487512487512488,
+      "p_holm": 0.37462537462537465
+    },
+    {
+      "x": "passphrase_preference",
+      "y": "password_manager",
+      "given": "language_cohort",
+      "n": 500,
+      "mi_bits": 0.004527422321449848,
+      "p": 0.8051948051948052,
+      "p_holm": 1.0
+    },
+    {
+      "x": "creation_method",
+      "y": "reuse_frequency",
+      "given": "language_cohort",
+      "n": 500,
+      "mi_bits": 0.01381147503067087,
+      "p": 0.6753246753246753,
+      "p_holm": 1.0
+    }
+  ],
+  "model": {
+    "n": 500,
+    "dropped_missing": 0,
+    "terms": [
+      {
+        "term": "Intercept",
+        "coef": 0.1507027663589793,
+        "odds_ratio": 1.1626510277196738,
+        "ci95": [
+          0.7925366043156011,
+          1.7056088070846023
+        ],
+        "p": 0.4408463440507725
+      },
+      {
+        "term": "C(reuse_frequency)[T.often]",
+        "coef": -0.5675807769934047,
+        "odds_ratio": 0.5668952270953815,
+        "ci95": [
+          0.367206366769394,
+          0.8751759979841116
+        ],
+        "p": 0.01041485684786417
+      },
+      {
+        "term": "C(reuse_frequency)[T.sometimes]",
+        "coef": 0.06598609313394672,
+        "odds_ratio": 1.0682118615834206,
+        "ci95": [
+          0.6970167120395767,
+          1.63708640197242
+        ],
+        "p": 0.7619434581904222
+      },
+      {
+        "term": "C(language_cohort)[T.English]",
+        "coef": 0.043779746881132245,
+        "odds_ratio": 1.0447522196105545,
+        "ci95": [
+          0.6841599670838998,
+          1.5953976451348355
+        ],
+        "p": 0.8393786680172448
+      },
+      {
+        "term": "C(language_cohort)[T.Hindi]",
+        "coef": 0.04730289873725949,
+        "odds_ratio": 1.0484395319989177,
+        "ci95": [
+          0.6704286946485456,
+          1.6395859261876453
+        ],
+        "p": 0.8357411958227783
+      }
+    ]
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "data_label": "SYNTHETIC DEMONSTRATION DATA",
+  "source": "data/synthetic/cultural_metadata.csv",
+  "embedding_method": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "sklearn_version": "1.10.0",
+  "languages": [
+    {
+      "language": "en",
+      "script_share": 1.0
+    },
+    {
+      "language": "en",
+      "script_share": 1.0
+    },
+    {
+      "language": "en",
+      "script_share": 1.0
+    },
+    {
+      "language": "en",
+      "script_share": 1.0
+    },
+    {
+      "language": "en",
+      "script_share": 1.0
+    },
+    {
+      "language": "en",
+      "script_share": 1.0
+    }
+  ],
+  "sentiment": [
+    {
+      "label": "neutral",
+      "score": 0.5932541489601135
+    },
+    {
+      "label": "neutral",
+      "score": 0.664208710193634
+    },
+    {
+      "label": "positive",
+      "score": 0.538223147392273
+    },
+    {
+      "label": "neutral",
+      "score": 0.6399068236351013
+    },
+    {
+      "label": "positive",
+      "score": 0.4615097939968109
+    },
+    {
+      "label": "neutral",
+      "score": 0.5493932962417603
+    }
+  ],
+  "themes": [
+    {
+      "theme": "nostalgia",
+      "similarity": 0.6182774901390076
+    },
+    {
+      "theme": "adventure",
+      "similarity": 0.6621552109718323
+    },
+    {
+      "theme": "adventure",
+      "similarity": 0.39930203557014465
+    },
+    {
+      "theme": "nature",
+      "similarity": 0.7026046514511108
+    },
+    {
+      "theme": "ambition",
+      "similarity": 0.6467059850692749
+    },
+    {
+      "theme": "belonging",
+      "similarity": 0.6573703289031982
+    }
+  ],
+  "theme_agreement": {
+    "accuracy": 0.8333333333333334,
+    "kappa": 0.8
+  },
+  "similarity": [
+    [
+      1.0,
+      0.7514,
+      0.7181,
+      0.511,
+      0.6555,
+      0.5946
+    ],
+    [
+      0.7514,
+      1.0,
+      0.7415,
+      0.575,
+      0.7217,
+      0.5956
+    ],
+    [
+      0.7181,
+      0.7415,
+      1.0,
+      0.6222,
+      0.8092,
+      0.6106
+    ],
+    [
+      0.511,
+      0.575,
+      0.6222,
+      1.0,
+      0.5819,
+      0.4413
+    ],
+    [
+      0.6555,
+      0.7217,
+      0.8092,
+      0.5819,
+      1.0,
+      0.6226
+    ],
+    [
+      0.5946,
+      0.5956,
+      0.6106,
+      0.4413,
+      0.6226,
+      1.0
+    ]
+  ],
+  "clusters": {
+    "labels": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      2
+    ],
+    "silhouette": 0.11781686544418335,
+    "xy": [
+      [
+        0.17884767055511475,
+        -0.2792592942714691
+      ],
+      [
+        0.06019973009824753,
+        -0.2440425604581833
+      ],
+      [
+        -0.027676181867718697,
+        -0.13351298868656158
+      ],
+      [
+        -0.6207553148269653,
+        0.2160702794790268
+      ],
+      [
+        0.0173355583101511,
+        -0.0594441220164299
+      ],
+      [
+        0.39204856753349304,
+        0.5001888871192932
+      ]
+    ]
+  }
+}

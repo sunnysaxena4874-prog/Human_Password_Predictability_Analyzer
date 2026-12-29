@@ -1,0 +1,4 @@
+max_file_mb: 20
+min_group_size: 10
+random_seed: 42
+db_path: data/processed/hppa.db
